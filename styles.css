@@ -563,6 +563,15 @@ body {
   font-weight: 400;
 }
 .cv-list .cv-status li + li { margin-top: 2px; }
+/* summary / premise paragraph under each paper (Research page) */
+.cv-list .cv-summary {
+  margin-top: 6px;
+  font-size: 0.96rem;
+  line-height: 1.6;
+  color: var(--text-soft);
+}
+.cv-list .cv-summary strong { color: var(--text); font-weight: 600; }
+.cv-list li:has(.cv-summary) + li { margin-top: 22px; }
 
 @media (max-width: 600px) {
   .cv-row { flex-direction: column; gap: 2px; }
